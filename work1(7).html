@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Registration Form — HTML5 Inputs</title>
+<style>
+  body{font-family: Arial, sans-serif; padding:20px; background:#f7f7f7}
+  form{background:#fff; padding:16px; border-radius:8px; max-width:420px; margin:auto}
+  label{display:block; margin-top:10px; font-weight:600}
+  input, select, textarea{width:100%; padding:8px; margin-top:6px; box-sizing:border-box}
+  .row{display:flex; gap:10px}
+  .row input{flex:1}
+  button{margin-top:12px; padding:8px 12px}
+</style>
+</head>
+<body>
+<form>
+  <h2>Register</h2>
+  <label for="name">Full name</label>
+  <input id="name" name="name" type="text" required>
+
+  <label for="dob">Date of birth</label>
+  <input id="dob" name="dob" type="date" min="1990-01-01" max="2010-12-31" required>
+
+  <label for="pref">Preferred course</label>
+  <input id="pref" name="pref" list="courses" placeholder="Choose or type">
+  <datalist id="courses">
+    <option value="Computer Science">
+    <option value="Commerce">
+    <option value="Fine Arts">
+    <option value="Biotechnology">
+  </datalist>
+
+  <label for="ageRange">Experience (years)</label>
+  <input id="ageRange" name="experience" type="range" min="0" max="10" value="2">
+
+  <label for="favColor">Favorite color</label>
+  <input id="favColor" name="color" type="color" value="#2b6cb0">
+
+  <label for="bio">Short bio</label>
+  <textarea id="bio" name="bio" rows="3" maxlength="200" placeholder="Tell us a bit..." required></textarea>
+
+  <div class="row">
+    <label style="flex:1">Phone
+      <input name="phone" type="tel" pattern="[0-9]{10}" placeholder="10 digits" required>
+    </label>
+  </div>
+
+  <button type="submit">Submit</button>
+</form>
+</body>
+</html>
